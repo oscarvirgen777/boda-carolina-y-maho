@@ -1,0 +1,559 @@
+
+:root {
+  --fondo: #f8f5f0;
+  --papel: #fffdf9;
+  --rosa: #c98d9d;
+  --rosa-claro: #ead0d3;
+  --rosa-palido: #f4e7e5;
+  --salvia: #aeb9a5;
+  --salvia-claro: #e6e9df;
+  --champagne: #c5ad91;
+  --texto: #79666a;
+  --texto-suave: #9a8588;
+  --linea: #e8ddd5;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--fondo);
+  color: var(--texto);
+  font-family: "Montserrat", sans-serif;
+  font-weight: 300;
+  line-height: 1.8;
+}
+
+h1, h2, h3 {
+  margin-top: 0;
+  color: #896f75;
+  font-family: "Cormorant Garamond", serif;
+  font-weight: 400;
+  line-height: 1.15;
+}
+
+h2 {
+  margin-bottom: 18px;
+  font-size: clamp(2.5rem, 5vw, 3.7rem);
+}
+
+p {
+  margin-top: 0;
+}
+
+/* PORTADA */
+
+.portada {
+  min-height: 760px;
+  display: grid;
+  place-items: center;
+  padding: 80px 22px;
+  text-align: center;
+
+  background:
+    linear-gradient(
+      rgba(248,245,240,.90),
+      rgba(248,245,240,.94)
+    ),
+    url("../assets/hacienda-palmas.webp") center / cover no-repeat;
+}
+
+.portada__contenido {
+  width: min(760px, 100%);
+  padding: clamp(30px, 6vw, 70px);
+  border: 1px solid rgba(197,173,145,.55);
+  outline: 1px solid rgba(197,173,145,.25);
+  outline-offset: 8px;
+  background: rgba(255,253,249,.70);
+}
+
+.sobrelinea {
+  margin-bottom: 12px;
+  color: #a8878e;
+  font-size: .68rem;
+  font-weight: 400;
+  letter-spacing: .22em;
+  line-height: 1.8;
+}
+
+.monograma {
+  margin: 8px 0 18px;
+  color: var(--rosa);
+  font-family: "Allura", cursive;
+  font-size: clamp(5rem, 13vw, 8rem);
+  line-height: 1;
+}
+
+.monograma span {
+  color: var(--champagne);
+  font-family: "Cormorant Garamond", serif;
+  font-size: .45em;
+}
+
+.nombres-completos {
+  color: #8b777a;
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(.95rem, 2vw, 1.25rem);
+  letter-spacing: .12em;
+  line-height: 1.9;
+}
+
+.nombres-completos span {
+  color: var(--champagne);
+  font-size: .8rem;
+}
+
+.separador {
+  width: 85px;
+  height: 1px;
+  margin: 28px auto;
+  background: var(--champagne);
+}
+
+.frase {
+  margin-bottom: 0;
+  color: var(--rosa);
+  font-family: "Allura", cursive;
+  font-size: 2.5rem;
+}
+
+.portada h1 {
+  margin: 0 0 15px;
+  font-size: clamp(3rem, 7vw, 5rem);
+}
+
+.invitacion {
+  color: var(--texto-suave);
+  font-size: .9rem;
+}
+
+/* FECHA PRINCIPAL */
+
+.fecha-principal {
+  display: grid;
+  grid-template-columns: auto auto;
+  justify-content: center;
+  align-items: center;
+  column-gap: 13px;
+  margin: 38px auto 0;
+  color: var(--rosa);
+  text-align: left;
+}
+
+.fecha-principal__dia {
+  grid-row: span 2;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 6rem;
+  line-height: .9;
+}
+
+.fecha-principal__mes {
+  align-self: end;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 1.8rem;
+  letter-spacing: .18em;
+}
+
+.fecha-principal__anio {
+  align-self: start;
+  color: var(--champagne);
+  font-size: .8rem;
+  letter-spacing: .25em;
+}
+
+.fecha-principal__texto {
+  grid-column: 1 / -1;
+  margin-top: 18px;
+  color: var(--texto-suave);
+  font-size: .7rem;
+  letter-spacing: .16em;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+/* SECCIONES */
+
+.seccion {
+  width: min(1080px, 100%);
+  margin: 0 auto;
+  padding: 90px 24px;
+  text-align: center;
+}
+
+/* CONTADOR */
+
+.cuenta {
+  padding-top: 100px;
+  padding-bottom: 95px;
+  background: var(--papel);
+}
+
+.fecha-secundaria {
+  margin-bottom: 34px;
+  color: var(--texto-suave);
+  font-family: "Cormorant Garamond", serif;
+  font-size: 1.4rem;
+}
+
+.contador {
+  display: flex;
+  justify-content: center;
+  max-width: 660px;
+  margin: 0 auto;
+  padding: 25px 10px;
+  border-top: 1px solid var(--rosa-claro);
+  border-bottom: 1px solid var(--rosa-claro);
+}
+
+.contador__unidad {
+  display: flex;
+  min-width: 25%;
+  flex-direction: column;
+  border-right: 1px solid var(--linea);
+}
+
+.contador__unidad:last-child {
+  border-right: 0;
+}
+
+.contador__unidad strong {
+  color: var(--rosa);
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(2.4rem, 6vw, 4rem);
+  font-weight: 400;
+  line-height: 1.1;
+}
+
+.contador__unidad span {
+  color: var(--texto-suave);
+  font-size: .62rem;
+  letter-spacing: .15em;
+}
+
+/* ITINERARIO */
+
+.itinerario__columnas {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  margin-top: 35px;
+  text-align: left;
+}
+
+.evento {
+  padding: 35px;
+  border: 1px solid var(--linea);
+  background: var(--papel);
+}
+
+.evento--recepcion {
+  background: #f4f2eb;
+}
+
+.evento__fecha {
+  margin-bottom: 12px;
+  color: #a8878e;
+  font-size: .68rem;
+  letter-spacing: .16em;
+}
+
+.evento h3 {
+  margin-bottom: 25px;
+  font-size: 2.2rem;
+}
+
+.evento__fila {
+  display: grid;
+  grid-template-columns: 115px 1fr;
+  gap: 12px;
+  padding: 16px 0;
+  border-top: 1px solid var(--linea);
+}
+
+.evento__fila time {
+  color: var(--rosa);
+  font-size: .83rem;
+  font-weight: 500;
+}
+
+.evento__fila strong {
+  color: #806b70;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 1.35rem;
+  font-weight: 500;
+}
+
+.evento__fila p {
+  margin: 2px 0 0;
+  color: var(--texto-suave);
+  font-size: .78rem;
+  line-height: 1.7;
+}
+
+.nota {
+  margin-top: 18px;
+  color: var(--texto-suave);
+  font-size: .72rem;
+}
+
+/* UBICACIONES */
+
+.ubicaciones {
+  width: 100%;
+  max-width: none;
+  padding: 90px max(24px, calc((100% - 1030px) / 2));
+  background: var(--salvia-claro);
+}
+
+.ubicaciones__tarjetas {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+  margin: 35px 0 55px;
+}
+
+.ubicacion {
+  padding: 32px 25px;
+  border: 1px solid rgba(174,185,165,.65);
+  background: rgba(255,253,249,.78);
+}
+
+.ubicacion__numero {
+  margin-bottom: 4px;
+  color: var(--champagne);
+  font-family: "Cormorant Garamond", serif;
+  font-size: 2.4rem;
+}
+
+.ubicacion__tipo {
+  color: #a8878e;
+  font-size: .65rem;
+  letter-spacing: .16em;
+}
+
+.ubicacion h3 {
+  margin: 12px 0;
+  font-size: 2rem;
+}
+
+.ubicacion > p:not(.ubicacion__numero):not(.ubicacion__tipo) {
+  color: var(--texto-suave);
+  font-size: .82rem;
+}
+
+.enlace {
+  display: inline-block;
+  margin-top: 16px;
+  padding-bottom: 4px;
+  border-bottom: 1px solid var(--rosa);
+  color: #9c737d;
+  font-size: .75rem;
+  letter-spacing: .04em;
+  text-decoration: none;
+}
+
+.enlace:hover {
+  color: var(--rosa);
+  border-color: var(--champagne);
+}
+
+/* IMAGEN DE LA HACIENDA: SIN RECORTE */
+
+.hacienda {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.hacienda img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.hacienda figcaption {
+  margin-top: 12px;
+  color: var(--texto-suave);
+  font-family: "Cormorant Garamond", serif;
+  font-size: 1.2rem;
+  letter-spacing: .08em;
+}
+
+/* VESTIMENTA Y REGALOS */
+
+.detalles {
+  display: grid;
+  grid-template-columns: .8fr 1.2fr;
+  gap: 24px;
+  align-items: stretch;
+}
+
+.detalle {
+  padding: 38px 30px;
+  border: 1px solid var(--linea);
+  background: var(--papel);
+}
+
+.detalle h2 {
+  font-size: 2.6rem;
+}
+
+.detalle > p:not(.sobrelinea):not(.nota) {
+  color: var(--texto-suave);
+  font-size: .85rem;
+}
+
+.regalos h2 {
+  font-size: 2.1rem;
+}
+
+.opciones-regalo {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 28px;
+  margin-top: 30px;
+}
+
+.opcion-sobre,
+.opcion-texto {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: var(--texto-suave);
+  font-size: .78rem;
+}
+
+.opcion-sobre svg {
+  width: 34px;
+  height: 26px;
+  margin-bottom: 7px;
+  fill: none;
+  stroke: var(--rosa);
+  stroke-width: 1;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.opcion-texto strong {
+  color: #896f75;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 1.2rem;
+  font-weight: 500;
+}
+
+/* MÚSICA */
+
+.musica {
+  padding-top: 55px;
+  padding-bottom: 65px;
+  background: #f1e9e5;
+}
+
+.musica h2 {
+  font-size: 2.4rem;
+}
+
+.musica audio {
+  width: min(420px, 100%);
+  margin-top: 10px;
+  accent-color: var(--rosa);
+}
+
+/* CIERRE */
+
+.cierre {
+  padding: 95px 22px;
+  text-align: center;
+  background: var(--papel);
+}
+
+.cierre h2 {
+  max-width: 650px;
+  margin: 5px auto 18px;
+  font-size: clamp(2.4rem, 5vw, 3.5rem);
+}
+
+.cierre > p:not(.frase):not(.cierre__fecha) {
+  color: var(--texto-suave);
+}
+
+.cierre__fecha {
+  margin-top: 25px;
+  color: var(--rosa);
+  font-size: .8rem;
+  letter-spacing: .22em;
+}
+
+footer {
+  padding: 20px;
+  color: var(--texto-suave);
+  font-size: .65rem;
+  letter-spacing: .22em;
+  text-align: center;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 760px) {
+
+  .portada {
+    min-height: auto;
+    padding: 45px 20px;
+  }
+
+  .portada__contenido {
+    padding: 35px 20px;
+  }
+
+  .seccion {
+    padding: 65px 18px;
+  }
+
+  .itinerario__columnas,
+  .ubicaciones__tarjetas,
+  .detalles {
+    grid-template-columns: 1fr;
+  }
+
+  .evento {
+    padding: 26px 20px;
+  }
+
+  .evento__fila {
+    grid-template-columns: 100px 1fr;
+    gap: 8px;
+  }
+
+  .ubicaciones {
+    padding: 65px 18px;
+  }
+
+  .opciones-regalo {
+    gap: 22px;
+  }
+}
+
+@media (max-width: 380px) {
+
+  .contador__unidad strong {
+    font-size: 2rem;
+  }
+
+  .contador__unidad span {
+    font-size: .53rem;
+  }
+
+  .evento__fila {
+    grid-template-columns: 1fr;
+    gap: 2px;
+  }
+}

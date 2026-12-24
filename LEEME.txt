@@ -1,0 +1,18 @@
+INVITACIÓN DE BODA C ♡ M
+
+1. Abre esta carpeta en Visual Studio Code.
+2. Inicia un servidor local desde PowerShell:
+   python -m http.server 5500
+3. Abre http://localhost:5500
+
+PERSONALIZAR:
+- Fechas y horas: index.html, atributos data-date de los contadores y textos de fecha.
+- Itinerario: busca la sección "Itinerario" en index.html.
+- Banco y transferencia: reemplaza los campos [Agregar ...] con los datos confirmados por los novios.
+- Música: coloca un archivo MP3 con el nombre musica.mp3 dentro de assets/audio/.
+  Usa una canción propia o con permiso/licencia. El navegador puede bloquear la reproducción automática.
+- Ubicación: el botón ya contiene el enlace de Google Maps que compartiste.
+
+IMPORTANTE:
+Las fechas están configuradas provisionalmente para marzo de 2027 y los horarios son ejemplos.
+El formulario de confirmación RSVP aún no está conectado a una base de datos ni envía respuestas.
