@@ -1,10 +1,10 @@
-
 <!DOCTYPE html>
 <html lang="es">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#f8f5f0">
+  <meta name="description" content="Acompáñanos a celebrar nuestra boda. Mahonri y Dora Carolina, marzo de 2027.">
   <title>Mahonri & Dora Carolina | Nuestra boda</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -22,7 +22,13 @@
         CON LA BENDICIÓN DE DIOS Y DE NUESTRAS FAMILIAS
       </p>
 
-      <div class="monograma">C <span>&</span> M</div>
+      <!-- El monograma floral ocupa el lugar de las iniciales C & M -->
+      <div class="monograma-logo">
+        <img
+          src="assets/logo-monograma.webp"
+          alt="Monograma floral de Mahonri y Carolina"
+        >
+      </div>
 
       <p class="nombres-completos">
         MAHONRI VALENZUELA NAJERA<br>
@@ -54,59 +60,40 @@
 
     <!-- CUENTA REGRESIVA DE LA RECEPCIÓN -->
     <section class="seccion cuenta" id="recepcion">
-
-      <p class="sobrelinea">
-        EL DÍA QUE CELEBRAREMOS NUESTRO AMOR
-      </p>
-
+      <p class="sobrelinea">EL DÍA QUE CELEBRAREMOS NUESTRO AMOR</p>
       <h2>La recepción</h2>
-
       <p class="fecha-secundaria">
         19 de marzo de 2027 · Hacienda Las Palmas
       </p>
 
       <div class="contador" data-date="2027-03-19T17:00:00-07:00">
-
         <div class="contador__unidad">
           <strong data-days>00</strong>
           <span>DÍAS</span>
         </div>
-
         <div class="contador__unidad">
           <strong data-hours>00</strong>
           <span>HORAS</span>
         </div>
-
         <div class="contador__unidad">
           <strong data-minutes>00</strong>
           <span>MINUTOS</span>
         </div>
-
         <div class="contador__unidad">
           <strong data-seconds>00</strong>
           <span>SEGUNDOS</span>
         </div>
-
       </div>
     </section>
 
     <!-- ITINERARIO -->
     <section class="seccion itinerario">
-
-      <p class="sobrelinea">
-        ACOMPAÑANOS EN ESTOS DÍAS TAN ESPECIALES
-      </p>
-
+      <p class="sobrelinea">ACOMPÁÑANOS EN ESTOS DÍAS TAN ESPECIALES</p>
       <h2>Itinerario</h2>
 
       <div class="itinerario__columnas">
-
         <article class="evento">
-
-          <p class="evento__fecha">
-            JUEVES · 18 DE MARZO
-          </p>
-
+          <p class="evento__fecha">JUEVES · 18 DE MARZO</p>
           <h3>Ceremonias</h3>
 
           <div class="evento__fila">
@@ -127,15 +114,10 @@
               </p>
             </div>
           </div>
-
         </article>
 
         <article class="evento evento--recepcion">
-
-          <p class="evento__fecha">
-            VIERNES · 19 DE MARZO
-          </p>
-
+          <p class="evento__fecha">VIERNES · 19 DE MARZO</p>
           <h3>Recepción</h3>
 
           <div class="evento__fila">
@@ -170,133 +152,78 @@
             </div>
           </div>
 
-          <p class="nota">
-            Los horarios de la recepción son provisionales.
-          </p>
-
+          <p class="nota">Los horarios de la recepción son provisionales.</p>
         </article>
-
       </div>
     </section>
 
     <!-- UBICACIONES -->
-    <section class="seccion ubicaciones">
+    <section class="ubicaciones" id="ubicaciones">
+      <div class="contenedor">
+        <p class="subtitulo-seccion">Nos encantará compartirlo contigo</p>
+        <h2 class="titulo-seccion">¿Dónde nos vemos?</h2>
 
-      <p class="sobrelinea">NOS ENCONTRAREMOS EN</p>
-      <h2>Ubicaciones</h2>
+        <div class="ubicaciones-grid">
+          <article class="ubicacion-card ubicacion-templo">
+            <div class="ubicacion-contenido">
+              <span class="ubicacion-etiqueta">18 de marzo</span>
+              <h3>Templo de Hermosillo</h3>
+              <p>Ceremonia de sellamiento</p>
+              <p class="ubicacion-hora">4:00 p. m.</p>
+              <a
+                href="https://maps.app.goo.gl/J5CDr5moFVtd4ij2A"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="boton-ubicacion"
+              >Ver ubicación</a>
+            </div>
+          </article>
 
-      <div class="ubicaciones__tarjetas">
-
-        <article class="ubicacion">
-
-          <p class="ubicacion__numero">01</p>
-
-          <p class="ubicacion__tipo">
-            CEREMONIA DE SELLAMIENTO
-          </p>
-
-          <h3>Templo de Hermosillo</h3>
-
-          <p>
-            La Iglesia de Jesucristo de los Santos
-            de los Últimos Días
-          </p>
-
-          <a class="enlace"
-             href="https://maps.app.goo.gl/J5CDr5moFVtd4ij2A"
-             target="_blank"
-             rel="noopener noreferrer">
-            Ver ubicación en Google Maps
-          </a>
-
-        </article>
-
-        <article class="ubicacion">
-
-          <p class="ubicacion__numero">02</p>
-
-          <p class="ubicacion__tipo">
-            RECEPCIÓN · 19 DE MARZO
-          </p>
-
-          <h3>Hacienda Las Palmas</h3>
-
-          <p>
-            Nos encantará celebrar este día contigo.
-          </p>
-
-          <a class="enlace"
-             href="https://maps.app.goo.gl/V7zbXjp6rySkaQwF8"
-             target="_blank"
-             rel="noopener noreferrer">
-            Ver ubicación en Google Maps
-          </a>
-
-        </article>
-
+          <article class="ubicacion-card ubicacion-hacienda">
+            <div class="ubicacion-contenido">
+              <span class="ubicacion-etiqueta">19 de marzo</span>
+              <h3>Hacienda Las Palmas</h3>
+              <p>Recepción de nuestra boda</p>
+              <p class="ubicacion-hora">5:00 p. m.</p>
+              <a
+                href="https://maps.app.goo.gl/V7zbXjp6rySkaQwF8"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="boton-ubicacion"
+              >Ver ubicación</a>
+            </div>
+          </article>
+        </div>
       </div>
-
-      <!-- IMAGEN COMPLETA DE LA HACIENDA -->
-      <figure class="hacienda">
-
-        <img
-          src="assets/hacienda-palmas.webp"
-          alt="Ilustración en acuarela de Hacienda Las Palmas con palmeras"
-          loading="lazy"
-        >
-
-        <figcaption>Hacienda Las Palmas</figcaption>
-
-      </figure>
-
     </section>
 
     <!-- VESTIMENTA Y REGALOS -->
     <section class="seccion detalles">
-
       <article class="detalle">
-
         <p class="sobrelinea">CÓDIGO DE VESTIMENTA</p>
-
         <h2>Formal</h2>
-
-        <p>
-          Nos encantará verte con tu atuendo formal favorito.
-        </p>
-
+        <p>Nos encantará verte con tu atuendo formal favorito.</p>
         <p class="nota">
           Sugerencia: tonos suaves y naturales.
           El blanco queda reservado para los novios.
         </p>
-
       </article>
 
       <article class="detalle regalos">
-
         <p class="sobrelinea">MESA DE REGALOS</p>
-
         <h2>Tu presencia es nuestro mejor regalo</h2>
-
         <p>
           Si deseas tener un detalle con nosotros,
           tendremos las siguientes opciones:
         </p>
 
         <div class="opciones-regalo">
-
           <div class="opcion-sobre">
-
-            <svg viewBox="0 0 48 36"
-                 role="img"
-                 aria-label="Sobre">
-
+            <svg viewBox="0 0 48 36" role="img" aria-label="Sobre">
               <rect x="2.5" y="3" width="43" height="30" rx="2.5"></rect>
               <path d="M3.5 5.5 24 21 44.5 5.5"></path>
-
             </svg>
-
             <span>Sobres</span>
-
           </div>
 
           <div class="opcion-texto">
@@ -308,18 +235,13 @@
             <strong>Transferencias</strong>
             <span>[Agregar datos bancarios]</span>
           </div>
-
         </div>
-
       </article>
-
     </section>
 
     <!-- MÚSICA -->
     <section class="seccion musica">
-
       <p class="sobrelinea">UNA MELODÍA PARA ACOMPAÑARNOS</p>
-
       <h2>Nuestra canción</h2>
 
       <audio controls loop preload="none">
@@ -330,31 +252,20 @@
       <p class="nota">
         Coloca tu archivo MP3 en assets/audio con el nombre musica.mp3.
       </p>
-
     </section>
 
     <!-- CIERRE -->
     <section class="cierre">
-
       <p class="frase">Será un día inolvidable</p>
-
       <h2>Nos encantará compartirlo contigo</h2>
-
       <p>Con cariño, Mahonri & Dora Carolina</p>
-
-      <p class="cierre__fecha">
-        19 · MARZO · 2027
-      </p>
-
+      <p class="cierre__fecha">19 · MARZO · 2027</p>
     </section>
 
   </main>
 
-  <footer>
-    C & M · 2027
-  </footer>
+  <footer>C & M · 2027</footer>
 
   <script src="js/script.js"></script>
-
 </body>
 </html>
