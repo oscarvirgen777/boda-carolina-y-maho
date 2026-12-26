@@ -1098,3 +1098,149 @@ footer {
   stroke: #b58b83 !important;
   stroke-width: 1.5;
 }
+
+
+
+/* ==================================
+   TOCADISCOS
+================================== */
+
+.tocadiscos {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+  width: min(390px, 100%);
+  margin: 35px auto;
+  padding: 22px;
+  border: 1px solid #ded5c8;
+  border-radius: 22px;
+  background: #fbf9f5;
+  color: #78696b;
+  text-align: left;
+  cursor: pointer;
+  box-shadow: 0 6px 20px rgba(80, 65, 50, 0.08);
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.tocadiscos:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 9px 24px rgba(80, 65, 50, 0.13);
+}
+
+.tocadiscos__plato {
+  position: relative;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 112px;
+  height: 112px;
+  border-radius: 50%;
+  background: #e9e3d4;
+}
+
+.tocadiscos .vinilo {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 94px;
+  height: 94px;
+  border-radius: 50%;
+  background: repeating-radial-gradient(
+    circle,
+    #20211e 0px,
+    #20211e 2px,
+    #393a34 3px,
+    #20211e 5px
+  );
+  box-shadow: 0 3px 8px rgba(0,0,0,.2);
+}
+
+.tocadiscos .vinilo__etiqueta {
+  width: 30px;
+  height: 30px;
+  border: 3px solid #d8d2bb;
+  border-radius: 50%;
+  background: #9c9b7e;
+}
+
+.tocadiscos .brazo {
+  position: absolute;
+  top: 3px;
+  right: -9px;
+  width: 40px;
+  height: 80px;
+  transform-origin: 30px 8px;
+  transition: transform .4s ease;
+}
+
+.tocadiscos__texto {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+}
+
+.tocadiscos .etiqueta {
+  font-family: "Montserrat", sans-serif;
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #8b7778;
+}
+
+.tocadiscos__titulo {
+  font-family: "Allura", cursive;
+  font-size: 32px;
+  color: #78696b;
+}
+
+/* REPRODUCCIÓN */
+
+.tocadiscos.reproduciendo .vinilo {
+  animation: girarTocadiscos 4s linear infinite;
+}
+
+.tocadiscos.reproduciendo .brazo {
+  transform: rotate(8deg);
+}
+
+@keyframes girarTocadiscos {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* CELULARES */
+
+@media (max-width: 480px) {
+  .tocadiscos {
+    gap: 16px;
+    padding: 16px;
+    width: 100%;
+  }
+
+  .tocadiscos__plato {
+    width: 90px;
+    height: 90px;
+  }
+
+  .tocadiscos .vinilo {
+    width: 76px;
+    height: 76px;
+  }
+
+  .tocadiscos .vinilo__etiqueta {
+    width: 25px;
+    height: 25px;
+  }
+
+  .tocadiscos__titulo {
+    font-size: 27px;
+  }
+
+  .tocadiscos .etiqueta {
+    font-size: 9px;
+    letter-spacing: 1px;
+  }
+}

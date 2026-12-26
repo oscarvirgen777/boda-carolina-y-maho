@@ -366,33 +366,38 @@
 
   <h2>Nuestra canción</h2>
 
-  <div class="reproductor-vinilo" id="reproductorVinilo">
+ 
+<!-- TOCADISCOS -->
+<button
+  class="tocadiscos"
+  id="tocadiscos"
+  type="button"
+  aria-label="Reproducir música"
+  aria-pressed="false"
+>
+  <span class="tocadiscos__plato">
+    <span class="vinilo">
+      <span class="vinilo__etiqueta"></span>
+    </span>
 
-    <div class="vinilo">
-      <div class="vinilo__centro"></div>
-    </div>
+    <svg class="brazo" viewBox="0 0 40 80" aria-hidden="true">
+      <circle cx="30" cy="8" r="6" fill="#E9E3D4" stroke="#8C8775" stroke-width="1"/>
+      <circle cx="30" cy="8" r="2.2" fill="#6E6A5B"/>
+      <path d="M30 8 L30 52 Q30 62 22 68" fill="none" stroke="#9C9784" stroke-width="2.4" stroke-linecap="round"/>
+      <rect x="15" y="64" width="10" height="12" rx="2" transform="rotate(35 20 70)" fill="#4B5535"/>
+    </svg>
+  </span>
 
-    <div class="reproductor-info">
-      <span id="estadoMusica">EN PAUSA</span>
-      <h3>Algo contigo</h3>
-    </div>
+  <span class="tocadiscos__texto">
+    <span class="etiqueta" id="estadoMusica">En pausa</span>
+    <span class="tocadiscos__titulo">Te Amo y Mas</span>
+  </span>
+</button>
 
-    <button
-      type="button"
-      id="botonMusica"
-      aria-label="Reproducir canción"
-    >
-      ▶
-    </button>
+<audio id="musicaBoda" loop preload="auto">
+  <source src="assets/audio/musica.mp3" type="audio/mpeg">
+</audio>
 
-  </div>
-
-  <audio id="musicaBoda" loop preload="auto">
-    <source src="assets/audio/musica.mp3" type="audio/mpeg">
-    Tu navegador no puede reproducir este audio.
-  </audio>
-
-</section>
 
 
     <!-- CIERRE -->

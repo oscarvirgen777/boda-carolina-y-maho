@@ -50,69 +50,54 @@ function iniciarContador() {
 // REPRODUCTOR DE MÚSICA
 // ==========================================
 
+
 function iniciarReproductor() {
   const musica = document.getElementById("musicaBoda");
-  const reproductor = document.getElementById("reproductorVinilo");
-  const boton = document.getElementById("botonMusica");
+  const tocadiscos = document.getElementById("tocadiscos");
   const estado = document.getElementById("estadoMusica");
 
-  if (!musica || !reproductor || !boton || !estado) {
-    console.warn("Faltan elementos del reproductor de música.");
+  if (!musica || !tocadiscos || !estado) {
+    console.warn("No se encontró el reproductor de música.");
     return;
   }
 
   musica.volume = 0.7;
   musica.loop = true;
 
-  // Actualizar apariencia según el estado de la canción.
-  function actualizarReproductor() {
+  function actualizarEstado() {
     const reproduciendo = !musica.paused;
 
-    reproductor.classList.toggle("reproduciendo", reproduciendo);
+    tocadiscos.classList.toggle("reproduciendo", reproduciendo);
+    tocadiscos.setAttribute("aria-pressed", String(reproduciendo));
 
-    estado.textContent = reproduciendo
-      ? "REPRODUCIENDO"
-      : "EN PAUSA";
+    estado.textContent = reproduciendo ? "Sonando" : "En pausa";
 
-    boton.textContent = reproduciendo ? "Ⅱ" : "▶";
-
-    boton.setAttribute(
+    tocadiscos.setAttribute(
       "aria-label",
-      reproduciendo ? "Pausar canción" : "Reproducir canción"
+      reproduciendo ? "Pausar música" : "Reproducir música"
     );
   }
 
-  // Reproducir la canción.
-  async function reproducirMusica() {
-    try {
-      await musica.play();
-    } catch (error) {
-      console.log("El navegador bloqueó la reproducción automática.");
-    }
-
-    actualizarReproductor();
-  }
-
-  // Botón de reproducción y pausa.
-  boton.addEventListener("click", async () => {
+  tocadiscos.addEventListener("click", async () => {
     if (musica.paused) {
-      await reproducirMusica();
+      try {
+        await musica.play();
+      } catch (error) {
+        console.warn("El navegador bloqueó la reproducción:", error);
+      }
     } else {
       musica.pause();
     }
+
+    actualizarEstado();
   });
 
-  // Sincronizar los cambios del audio.
-  musica.addEventListener("play", actualizarReproductor);
-  musica.addEventListener("pause", actualizarReproductor);
-  musica.addEventListener("ended", actualizarReproductor);
+  musica.addEventListener("play", actualizarEstado);
+  musica.addEventListener("pause", actualizarEstado);
+  musica.addEventListener("ended", actualizarEstado);
 
-  // Intentar reproducir automáticamente.
-  reproducirMusica();
-
-  actualizarReproductor();
+  actualizarEstado();
 }
-
 
 // ==========================================
 // INICIAR LA INVITACIÓN
