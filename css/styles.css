@@ -1,31 +1,16 @@
 /* =========================================
-   INVITACIÓN MAHONRI & DORA CAROLINA
-   Estilo: papelería fina + acuarela botánica
+   CONFIGURACIÓN GENERAL
 ========================================= */
 
-:root {
-  --fondo: #f8f5f0;
-  --papel: #fffdf9;
-  --rosa: #c98d9d;
-  --rosa-claro: #ead0d3;
-  --rosa-palido: #f4e7e5;
-  --salvia: #aeb9a5;
-  --salvia-claro: #e6e9df;
-  --olivo: #777c57;
-  --champagne: #c5ad91;
-  --texto: #79666a;
-  --texto-suave: #9a8588;
-  --linea: #e8ddd5;
-}
-
-* {
+*,
+*::before,
+*::after {
   box-sizing: border-box;
 }
 
 html {
   scroll-behavior: smooth;
 }
-
 body {
   margin: 0;
   background: var(--fondo);
