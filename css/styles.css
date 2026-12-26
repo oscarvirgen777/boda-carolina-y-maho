@@ -1376,9 +1376,3 @@ footer {
   }
 }
 
-@media (max-width: 760px) {
-  .portada::before,
-  .portada::after {
-    display: none;
-  }
-}
