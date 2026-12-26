@@ -14,11 +14,43 @@
 
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Allura&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
 
-<link rel="stylesheet" href="css/styles.css?v=2">
+<link rel="stylesheet" href="css/styles.css?v=3">
 </head>
 
 <body>
+  <!-- SOBRE DE BIENVENIDA -->
+  <div class="sobre-inicial" id="sobreInicial">
 
+    <div class="sobre-inicial__contenido">
+
+      <p class="sobre-inicial__encabezado">
+        UNA INVITACIÓN ESPECIAL
+      </p>
+
+      <h2 class="sobre-inicial__titulo">
+        Para ti, con cariño
+      </h2>
+
+<button
+  class="sobre-inicial__boton"
+  id="abrirInvitacion"
+  type="button"
+  aria-label="Abrir invitación de boda"
+>
+  <span class="sobre-inicial__cuerpo"></span>
+  <span class="sobre-inicial__solapa"></span>
+</button>
+
+      <p class="sobre-inicial__indicacion">
+        Toca el sobre para abrir tu invitación
+      </p>
+
+      <span class="sobre-inicial__fecha">
+        19 · MARZO · 2027
+      </span>
+
+    </div>
+  </div>
   <!-- PORTADA -->
   <header class="portada">
     <div class="portada__contenido">
@@ -58,9 +90,88 @@
 
     </div>
   </header>
+<!-- Disco flotante -->
+<button class="disco-mini" id="discoMini" type="button"
+  aria-label="Reproducir música" aria-pressed="false">
+  <span class="vinilo">
+    <span class="vinilo__etiqueta"></span>
+  </span>
+</button>
 
   <main>
+<!-- RESERVA LA FECHA -->
+<section class="seccion reserva-fecha">
 
+  <p class="sobrelinea">UN DÍA PARA RECORDAR</p>
+
+  <h2 class="reserva-fecha__titulo">Reserva la fecha</h2>
+
+  <p class="reserva-fecha__subtitulo">
+    Nos encantará compartir este momento contigo
+  </p>
+
+  <div class="calendario-boda">
+
+    <p class="calendario-boda__mes">MARZO</p>
+    <p class="calendario-boda__anio">2027</p>
+
+    <div class="calendario-boda__dias">
+      <span>DOM</span><span>LUN</span><span>MAR</span>
+      <span>MIÉ</span><span>JUE</span><span>VIE</span>
+      <span>SÁB</span>
+    </div>
+
+    <div class="calendario-boda__numeros">
+      <span> </span><span>1</span><span>2</span><span>3</span>
+      <span>4</span><span>5</span><span>6</span>
+      <span>7</span><span>8</span><span>9</span>
+      <span>10</span><span>11</span><span>12</span><span>13</span>
+      <span>14</span><span>15</span><span>16</span>
+      <span>17</span><span>18</span>
+      <span class="dia-especial">19</span>
+      <span>20</span>
+      <span>21</span><span>22</span><span>23</span>
+      <span>24</span><span>25</span><span>26</span><span>27</span>
+      <span>28</span><span>29</span><span>30</span><span>31</span>
+    </div>
+
+    <p class="calendario-boda__detalle">
+      VIERNES · 19 DE MARZO
+    </p>
+
+  </div>
+
+<!-- ESCRITURA DEL LIBRO DE MORMÓN -->
+<a
+  class="reserva-fecha__enlace"
+  href="https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/18?lang=spa&id=p21#p21"
+  target="_blank"
+  rel="noopener noreferrer"
+>
+  <p class="reserva-fecha__versiculo">
+    «...que sus corazones estén entrelazados en unidad y amor el uno para con el otro».
+  </p>
+
+  <span class="reserva-fecha__cita">
+    MOSÍAH 18:21
+  </span>
+
+  <span class="reserva-fecha__libro">
+    LIBRO DE MORMÓN
+  </span>
+</a>
+
+  <a
+    class="boton-calendario"
+    href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Recepci%C3%B3n%20de%20boda%20-%20Mahonri%20y%20Dora%20Carolina&dates=20270319T210000/20270320T000000&ctz=America/Hermosillo"
+    target="_blank"
+    rel="noopener noreferrer"
+  >
+    <span>＋</span> Agregar a mi calendario
+  </a>
+
+</section>
+```
     <!-- CUENTA REGRESIVA -->
 
 <!-- NUESTRA FOTOGRAFÍA -->
@@ -117,6 +228,8 @@
         </div>
 
       </div>
+
+
     </section>
 
 
@@ -410,7 +523,7 @@
 
   <span class="tocadiscos__texto">
     <span class="etiqueta" id="estadoMusica">En pausa</span>
-    <span class="tocadiscos__titulo">Te Amo y Mas</span>
+    <span class="tocadiscos__titulo">Allí donde hay Amor</span>
   </span>
 </button>
 
