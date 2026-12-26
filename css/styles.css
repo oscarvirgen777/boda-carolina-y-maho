@@ -863,318 +863,6 @@ footer {
   background: #25251f;
 }
 
-/* GIRO DEL DISCO */
-
-.reproductor-vinilo.reproduciendo .vinilo {
-  animation: girarVinilo 3s linear infinite;
-}
-
-@keyframes girarVinilo {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
-}
-
-/* BRAZO DEL TOCADISCOS */
-
-.brazo-vinilo {
-  position: absolute;
-  top: 12px;
-  left: 155px;
-  width: 38px;
-  height: 75px;
-  transform: rotate(-18deg);
-  transform-origin: top center;
-  transition: transform 0.4s ease;
-  pointer-events: none;
-}
-
-.brazo-vinilo__base {
-  position: absolute;
-  top: 0;
-  left: 12px;
-  width: 16px;
-  height: 16px;
-  border: 2px solid #aaa58e;
-  border-radius: 50%;
-  background: #f5f0e5;
-}
-
-.brazo-vinilo__aguja {
-  position: absolute;
-  top: 12px;
-  left: 19px;
-  width: 2px;
-  height: 58px;
-  background: #aaa58e;
-}
-
-.brazo-vinilo__aguja::after {
-  content: "";
-  position: absolute;
-  bottom: 0;
-  left: -3px;
-  width: 8px;
-  height: 10px;
-  border-radius: 2px;
-  background: #858b6b;
-}
-
-.reproductor-vinilo.reproduciendo .brazo-vinilo {
-  transform: rotate(-8deg);
-}
-
-/* TEXTO */
-
-.vinilo__texto {
-  text-align: left;
-  flex: 1;
-}
-
-.estado-musica {
-  display: block;
-  margin-bottom: 7px;
-  color: #77765f;
-  font-family: "Montserrat", sans-serif;
-  font-size: 11px;
-  letter-spacing: 4px;
-}
-
-.vinilo__texto h2 {
-  margin: 0;
-  color: #393b2d;
-  font-family: "Allura", cursive;
-  font-size: 37px;
-  font-weight: 400;
-  white-space: nowrap;
-}
-
-/* BOTÓN */
-
-.boton-musica {
-  margin-top: 8px;
-  padding: 5px 13px;
-  border: 1px solid #c6b7a0;
-  border-radius: 30px;
-  background: transparent;
-  color: #77765f;
-  font-size: 13px;
-  cursor: pointer;
-  transition: all 0.3s ease;
-}
-
-.boton-musica:hover {
-  background: #e9e4d8;
-}
-
-/* CELULARES */
-
-@media (max-width: 480px) {
-  .reproductor-vinilo {
-    gap: 22px;
-    min-height: 125px;
-    padding: 20px;
-  }
-
-  .vinilo {
-    width: 85px;
-    height: 85px;
-  }
-
-  .brazo-vinilo {
-    left: 125px;
-    top: 8px;
-    transform: scale(0.85) rotate(-18deg);
-  }
-
-  .vinilo__texto h2 {
-    font-size: 30px;
-  }
-
-  .estado-musica {
-    font-size: 9px;
-    letter-spacing: 3px;
-  }
-}
-
-
-
-/* ==================================
-   VESTIMENTA Y MESA DE REGALOS
-================================== */
-
-.detalles {
-  width: min(1100px, 92%);
-  margin: 80px auto;
-  display: grid;
-  grid-template-columns: 0.85fr 1.15fr;
-  align-items: stretch;
-  gap: 24px;
-}
-
-.detalle {
-  min-width: 0;
-  padding: 45px 30px;
-  text-align: center;
-  border: 1px solid #e5ddd3;
-  background: rgba(255, 253, 250, 0.94);
-}
-
-.detalle h2 {
-  margin: 15px 0 20px;
-}
-
-.detalle p {
-  line-height: 1.8;
-}
-
-.regalos {
-  display: flex;
-  flex-direction: column;
-  justify-content: flex-start;
-}
-
-.opciones-regalo {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 20px;
-  margin-top: 38px;
-}
-
-.opcion-texto {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: flex-start;
-  gap: 12px;
-  min-width: 0;
-  text-align: center;
-}
-
-.opcion-texto svg {
-  width: 75px;
-  height: 75px;
-  fill: none;
-  stroke: #897879;
-  stroke-width: 1.3;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-}
-
-.opcion-texto strong {
-  font-family: "Cormorant Garamond", serif;
-  font-size: 20px;
-  font-weight: 500;
-  color: #78696b;
-}
-
-.opcion-texto span {
-  font-size: 13px;
-  line-height: 1.6;
-  color: #8b8180;
-}
-
-
-/* ==================================
-   REPRODUCTOR DE MÚSICA
-================================== */
-
-.musica {
-  width: min(700px, 90%);
-  margin: 80px auto;
-  padding: 45px 25px;
-  text-align: center;
-  border: 1px solid #e5ddd3;
-  background: #f5eeea;
-}
-
-.reproductor-vinilo {
-  width: min(440px, 100%);
-  min-height: 145px;
-  margin: 30px auto 0;
-  padding: 20px 25px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 20px;
-  border: 1px solid #d9cfc6;
-  border-radius: 90px;
-  background: #fbf9f5;
-}
-
-.vinilo {
-  width: 100px;
-  height: 100px;
-  flex-shrink: 0;
-  display: grid;
-  place-items: center;
-  border-radius: 50%;
-  background: repeating-radial-gradient(
-    circle,
-    #292927 0px,
-    #292927 3px,
-    #41413d 4px,
-    #292927 6px
-  );
-  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.15);
-}
-
-.vinilo__centro {
-  width: 28px;
-  height: 28px;
-  border: 5px solid #d9d8c6;
-  border-radius: 50%;
-  background: #a8a78c;
-}
-
-.reproductor-info {
-  flex: 1;
-  text-align: left;
-}
-
-.reproductor-info span {
-  font-size: 11px;
-  letter-spacing: 3px;
-  color: #8b7778;
-}
-
-.reproductor-info h3 {
-  margin: 7px 0 0;
-  font-family: "Allura", cursive;
-  font-size: 32px;
-  font-weight: 400;
-  color: #78696b;
-}
-
-#botonMusica {
-  width: 42px;
-  height: 42px;
-  flex-shrink: 0;
-  border: 1px solid #cbb9ad;
-  border-radius: 50%;
-  background: transparent;
-  color: #806d6d;
-  font-size: 16px;
-  cursor: pointer;
-}
-
-.reproductor-vinilo.reproduciendo .vinilo {
-  animation: girarVinilo 4s linear infinite;
-}
-
-@keyframes girarVinilo {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
-}
-
-
 /* ==================================
    CIERRE DE LA INVITACIÓN
 ================================== */
@@ -1259,33 +947,141 @@ footer {
 
 
 
+
 /* ==================================
-   MESA DE REGALOS - ESTILOS DEFINITIVOS
+   REPRODUCTOR DE MÚSICA
 ================================== */
 
-.regalos .opciones-regalo {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 22px;
-  max-width: 850px;
-  margin: 38px auto 20px;
+.reproductor-vinilo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  width: min(440px, 100%);
+  min-height: 145px;
+  margin: 30px auto 0;
+  padding: 20px 25px;
+  border: 1px solid #d9cfc6;
+  border-radius: 90px;
+  background: #fbf9f5;
+  box-sizing: border-box;
 }
 
-.regalos .opcion-texto {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: flex-start;
-  gap: 10px;
-  text-align: center;
-  min-width: 0;
+.vinilo {
+  position: relative;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  background: repeating-radial-gradient(
+    circle,
+    #292927 0px,
+    #292927 3px,
+    #41413d 4px,
+    #292927 6px
+  );
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.15);
 }
+
+.vinilo__centro {
+  width: 28px;
+  height: 28px;
+  border: 5px solid #d9d8c6;
+  border-radius: 50%;
+  background: #a8a78c;
+  box-sizing: border-box;
+}
+
+.reproductor-info {
+  flex: 1;
+  min-width: 0;
+  text-align: left;
+}
+
+.reproductor-info span {
+  display: block;
+  font-family: "Montserrat", sans-serif;
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: #8b7778;
+}
+
+.reproductor-info h3 {
+  margin: 7px 0 0;
+  font-family: "Allura", cursive;
+  font-size: 32px;
+  font-weight: 400;
+  color: #78696b;
+}
+
+#botonMusica {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  flex-shrink: 0;
+  padding: 0;
+  border: 1px solid #cbb9ad;
+  border-radius: 50%;
+  background: transparent;
+  color: #806d6d;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.reproductor-vinilo.reproduciendo .vinilo {
+  animation: girarVinilo 4s linear infinite;
+}
+
+@keyframes girarVinilo {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* ADAPTACIÓN A CELULARES */
+@media (max-width: 480px) {
+  .reproductor-vinilo {
+    width: 100%;
+    min-height: 115px;
+    gap: 12px;
+    padding: 15px;
+  }
+
+  .vinilo {
+    width: 75px;
+    height: 75px;
+  }
+
+  .vinilo__centro {
+    width: 23px;
+    height: 23px;
+  }
+
+  .reproductor-info span {
+    font-size: 9px;
+    letter-spacing: 1px;
+  }
+
+  .reproductor-info h3 {
+    font-size: 26px;
+  }
+
+  #botonMusica {
+    width: 38px;
+    height: 38px;
+  }
+}
+
+
+/* CORRECCIÓN DEFINITIVA DE ICONOS - MESA DE REGALOS */
 
 .regalos .opcion-texto svg {
-  display: block;
-  width: 48px;
-  height: 48px;
-  margin-bottom: 8px;
   fill: none !important;
   stroke: #b58b83 !important;
   stroke-width: 1.5;
@@ -1294,82 +1090,11 @@ footer {
 }
 
 .regalos .opcion-texto svg rect,
-.regalos .opcion-texto svg path {
+.regalos .opcion-texto svg path,
+.regalos .opcion-texto svg circle,
+.regalos .opcion-texto svg line,
+.regalos .opcion-texto svg polygon {
   fill: none !important;
   stroke: #b58b83 !important;
-}
-
-.regalos .opcion-texto strong {
-  font-family: "Cormorant Garamond", serif;
-  font-size: 20px;
-  font-weight: 500;
-  color: #78696b;
-}
-
-.regalos .opcion-texto span {
-  font-size: 13px;
-  line-height: 1.6;
-  color: #8b8180;
-}
-
-@media (max-width: 650px) {
-  .regalos .opciones-regalo {
-    grid-template-columns: 1fr;
-    gap: 30px;
-  }
-}
-
-
-
-/* ==================================
-   MESA DE REGALOS
-================================== */
-
-.regalos .opciones-regalo {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 22px;
-  max-width: 850px;
-  margin: 38px auto 20px;
-}
-
-.regalos .opcion-texto {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 10px;
-  text-align: center;
-  color: #8b8180;
-}
-
-.regalos .opcion-texto svg {
-  width: 48px;
-  height: 48px;
-  display: block;
-  fill: transparent;
-  stroke: #b58b83;
   stroke-width: 1.5;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-}
-
-.regalos .opcion-texto strong {
-  font-family: "Cormorant Garamond", serif;
-  font-size: 20px;
-  font-weight: 500;
-  color: #78696b;
-}
-
-.regalos .opcion-texto span {
-  font-size: 13px;
-  line-height: 1.6;
-  color: #8b8180;
-}
-
-@media (max-width: 650px) {
-  .regalos .opciones-regalo {
-    grid-template-columns: 1fr;
-    gap: 30px;
-  }
 }
