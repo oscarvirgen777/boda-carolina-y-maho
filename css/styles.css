@@ -18,9 +18,6 @@
   --linea: #e8ddd5;
 }
 
-* {
-  box-sizing: border-box;
-}
 /* EVITAR DESBORDAMIENTOS Y DESPLAZAMIENTOS */
 *,
 *::before,
