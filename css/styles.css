@@ -1244,3 +1244,76 @@ footer {
     letter-spacing: 1px;
   }
 }
+
+/* QUITAR RESALTADO AZUL DEL TOCADISCOS */
+
+.tocadiscos {
+  -webkit-tap-highlight-color: transparent;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.tocadiscos:focus {
+  outline: none;
+}
+
+/* Mantener indicador accesible al navegar con teclado */
+.tocadiscos:focus-visible {
+  outline: 2px solid #b58b83;
+  outline-offset: 4px;
+}
+
+
+/* ==================================
+   FOTOGRAFÍA DE LOS NOVIOS
+================================== */
+
+.foto-pareja {
+  padding: 65px 20px;
+  text-align: center;
+  background: #f8f3ef;
+}
+
+.foto-pareja h2 {
+  margin-bottom: 30px;
+  color: #78696b;
+}
+
+.foto-pareja__marco {
+  position: relative;
+  width: min(460px, 100%);
+  margin: 0 auto;
+  padding: 10px;
+  border: 1px solid #c9aaa4;
+  background: #fffdf9;
+  box-shadow: 0 8px 25px rgba(100, 75, 65, 0.12);
+}
+
+.foto-pareja__marco img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 620px;
+  object-fit: cover;
+}
+
+.foto-pareja__frase {
+  margin: 25px auto 0;
+  font-family: "Allura", cursive;
+  font-size: 30px;
+  color: #987b7b;
+}
+
+@media (max-width: 480px) {
+  .foto-pareja {
+    padding: 45px 18px;
+  }
+
+  .foto-pareja__marco {
+    padding: 7px;
+  }
+
+  .foto-pareja__frase {
+    font-size: 27px;
+  }
+}
